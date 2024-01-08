@@ -1,4 +1,4 @@
-Patrick Mautari
-Lucas F. Almeida
-Enzo Pellegrini
-Lucas Marques
+Patrick Mautari 
+Lucas F. Almeida 
+Enzo Pellegrini 
+Lucas Marques 
