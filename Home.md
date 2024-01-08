@@ -1,1 +1,6 @@
-Welcome to the 5G-Event-Patterns-ML wiki!
+## Integrantes do projeto
+
+Patrick Mautari
+Lucas Almeida
+Enzo Pellegrini
+Lucas Marques
