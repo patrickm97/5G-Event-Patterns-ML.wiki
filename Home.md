@@ -1,6 +1,6 @@
 ## Integrantes do projeto
 
-Patrick Mautari
-Lucas Almeida
-Enzo Pellegrini
-Lucas Marques
+Patrick Mautari  
+Lucas Almeida  
+Enzo Pellegrini  
+Lucas Marques  
